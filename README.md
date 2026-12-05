@@ -1,4 +1,4 @@
-# Download HWID Changer 2026 Full Edition for Windows 10 & 11 – Free Hardware ID Manager Tool
+# Download HWID SPOOFER 2026 Full Edition for Windows 10 & 11 – Free Hardware ID Manager Tool
 
 **Hardware ID Manager for Windows 10 and 11**
 
